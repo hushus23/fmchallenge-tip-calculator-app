@@ -23,34 +23,34 @@
 <div id="title" class="text-4xl font-bold text-[#00474B] text-center mb-10 leading-none"><h2>SPLI</br>TTER</h2></div>
 <div id="card" class="grid md:grid-cols-2 gap-8 bg-white p-8 rounded-2xl shadow-lg max-w-4xl w-full">
   <div id="input" class="max-w-sm mx-auto">
-    <label for="bill" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Bill</label>
+    <label for="bill" class="block mb-2 text-sm font-medium text-gray-900">Bill</label>
     <div class="relative mb-5">
       <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
-        <img class="w-4 h-4 text-gray-500 dark:text-gray-400" src="images/icon-dollar.svg" alt="">
+        <img class="w-4 h-4 text-gray-500" src="images/icon-dollar.svg" alt="">
       </div>
-      <input type="number" id="bill" class="block w-full p-4 ps-10 text-sm text-gray-900 border-gray-300 rounded-lg text-end focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="0" required>
+      <input type="number" id="bill" class="block w-full p-4 ps-10 text-sm text-gray-900 border-gray-300 rounded-lg text-end focus:ring-teal-500 focus:border-green-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="0" required>
     </div>
     
     <div class="mb-5">
       <label for="tip" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Select Tip %</label>
       <div id="tip-select" class="grid grid-cols-3 gap-4 mb-4" name="tip">
-        <button class="text-white bg-[#00474B] hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(5)">5%</button>
-        <button class="text-white bg-[#00474B] hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(10)">10%</button>
-        <button class="text-white bg-[#00474B] hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(15)">15%</button>
-        <button class="text-white bg-[#00474B] hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(25)">25%</button>
-        <button class="text-white bg-[#00474B] hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(50)">50%</button>
+        <button class="text-white bg-[#00474B] hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 focus:outline-none " onclick="setTip(5)">5%</button>
+        <button class="text-white bg-[#00474B] hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 focus:outline-none " onclick="setTip(10)">10%</button>
+        <button class="text-white bg-[#00474B] hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 focus:outline-none " onclick="setTip(15)">15%</button>
+        <button class="text-white bg-[#00474B] hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 focus:outline-none " onclick="setTip(25)">25%</button>
+        <button class="text-white bg-[#00474B] hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-medium rounded-lg text-lg px-5 py-2.5 me-2 mb-2 focus:outline-none " onclick="setTip(50)">50%</button>
         <!-- <button class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(custom)">Custom</button> -->
-        <input type="number" id="custom-tip" class="text-white bg-gray-50 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-bold rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" onclick="setTip(custom)" placeholder="Custom"></input>
+        <input type="number" id="custom-tip" class="text-white bg-gray-50 hover:bg-teal-800 focus:ring-4 focus:ring-teal-300 font-bold rounded-lg text-sm px-5 py-2.5 me-2 mb-2 focus:outline-none" onclick="setTip(custom)" placeholder="Custom"></input>
       </div>
 <!--  <input type="number" id="custom-tip" class="bg-gray-100 text-right text-xl font-bold text-[#00474B] rounded-lg p-2 w-full" placeholder="Custom"> -->
     </div>
 
-    <label for="people" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">People</label>
+    <label for="people" class="block mb-2 text-sm font-medium text-gray-900">People</label>
     <div class="relative mb-5">
       <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
         <img class="w-4 h-4 text-gray-500 dark:text-gray-400" src="images/icon-person.svg" alt="">
       </div>
-      <input type="number" id="people" class="block w-full p-4 ps-10 text-sm text-gray-900 border-gray-300 rounded-lg text-end bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="0" required>
+      <input type="number" id="people" class="block w-full p-4 ps-10 text-sm text-gray-900 border-gray-300 rounded-lg text-end bg-gray-50 focus:ring-teal-500 focus:border-teal-500" placeholder="0" required>
     </div>
     
 
